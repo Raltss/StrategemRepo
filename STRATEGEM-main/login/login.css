@@ -1,0 +1,318 @@
+@import url('https://fonts.cdnfonts.com/css/sk-concretica');
+@import url('https://fonts.googleapis.com/css2?family=Armata&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@font-face {
+  font-family: 'MANATA';
+  src: url('../FONTS/mbf-manata/MBFManata.eot');
+  src: local('MBF Manata'), local('MBFManata'),
+      url('../FONTS/mbf-manata/MBFManata.eot?#iefix') format('embedded-opentype'),
+      url('../FONTS/mbf-manata/MBFManata.woff2') format('woff2'),
+      url('../FONTS/mbf-manata/MBFManata.woff') format('woff'),
+      url('../FONTS/mbf-manata/MBFManata.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face{
+  src: url(fonts/NeueMontreal-Regular.otf);
+  font-family: 'Neue';
+}
+
+@font-face{
+  src: url(fonts/NeueMontreal-Light.otf);
+  font-family: 'Neue-Light';
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(loginbg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* whole box*/
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 1100px;
+  height: 684px;
+  margin: 50px;
+  border-radius: 12px;  border: 1px hard #000000;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, rgba(102, 102, 102, 0.12) 100%);
+  border: 1px solid #777;
+  box-shadow: 0px 4px 36px 5px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(35.5px)
+}
+
+.login-form, .welcome-text, .signup-form{
+  padding: 20px 40px;
+}
+
+/* left side */
+.login-form {
+  display: grid;
+  grid-template-rows: 1.2fr 4fr 0.5fr;
+}
+
+.login, .signup{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login h2, .signup h2{
+  font-family: 'SK Concretica', sans-serif;
+  font-weight: 400;
+  font-size: clamp(20px, 36px, 48px);
+  text-align: center;
+}
+
+.login-input{
+  display: grid;
+  flex-direction: column;
+  grid-template-rows: 7fr 3fr 2fr;
+}
+
+.inputs{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"],
+.signup-form input[type="email"],
+.signup-form input[type="password"]{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 30px;
+  background: rgba(0, 0, 0, 0.41);
+  height: 69px;
+  gap: 0px;
+  border-radius: 12px;
+  opacity: 0px;
+  box-shadow: 0px 4px 36px 5px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(47.099998474121094px);
+  color: #ffffff;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: clamp(10px, 14px, 18px);
+}
+
+.remember-forgot label, .remember-forgot a{
+  color: #B7B7B7;
+}
+
+.sign-in, .sign-up{
+  display: flex;
+  justify-content: center;
+}
+
+.sign-in button, .sign-up button {
+  background: linear-gradient(90deg, #66FCF1 0%, #45A29F 100%);
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  min-width: 300px;
+  max-height: 70px;
+  border-radius: 24px;
+  
+  font-family: 'SK Concretica', sans-serif;
+  font-weight: 400;
+  font-size: clamp(16px, 23px, 30px);
+  padding: 20px 0px;  
+}
+
+.register{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.register p, .register a{
+  color: #B7B7B7;
+}
+
+
+/* sign up */
+.signup-form {
+  display: grid;
+  /* display: none; */
+  grid-template-rows: 2fr 8fr;
+}
+
+.signup-input{
+  display: grid;
+  flex-direction: column;
+  grid-template-rows: 9fr 3fr;
+}
+
+.signup-form input[type="text"]{
+  width: 49%;
+  padding: 10px;
+  margin-bottom: 30px;
+  background: rgba(0, 0, 0, 0.41);
+  height: 69px;
+  gap: 0px;
+  border-radius: 12px;
+  opacity: 0px;
+  box-shadow: 0px 4px 36px 5px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(47.099998474121094px);
+  color: #ffffff;
+}
+
+
+/* sliding panel */
+#panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  transition: transform 0.75s ease-in-out;
+  transform: translateX(100%);
+  z-index: 1;
+}
+
+#panel.active {
+  transform: translateX(0);
+}
+
+.welcome-text {
+  display: grid;
+  grid-template-rows: 0.8fr 1fr 1fr 0.2fr;
+  flex: 1;
+  height: 100%;
+  padding-left: 20px;
+  border-radius: 10px;
+  background: rgba(69, 69, 69, 1);
+  border: 1px solid;
+  border-image-source: linear-gradient(180deg, rgba(152, 146, 146, 0) 0%, rgba(50, 48, 48, 0) 100%);
+  box-shadow: 0px 4px 36px 5px rgba(0, 0, 0, 0.25);
+  /* lowkey not needed */
+  backdrop-filter: blur(98.69999694824219px)
+}
+
+.welcome{
+ display: flex;
+ align-items: center;
+}
+
+.welcome h2{
+  font-family: "MANATA";
+  font-weight: 400;
+  font-size: clamp(20px, 36px, 48px);
+  text-align: center;
+}
+
+span{
+  color: rgba(102, 252, 241, 1);
+  
+}
+
+.textbox1 , .textbox2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0px 40px
+}
+
+.textbox2{
+  justify-content: start;
+}
+
+h3{
+  font-family: 'SK Concretica', sans-serif;
+  font-size: clamp(12px, 16px, 20px);
+  font-weight: 400;
+  line-height: 29px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+
+}
+
+p{ 
+  font-family: Neue Montreal;
+  font-size: clamp(8px, 13px, 18px);
+  font-weight: 400;
+  line-height: 29px;
+  text-align: left;
+}
+
+.disclaimer{
+  display: flex;
+  flex-direction: column-reverse;
+  margin: 0px 40px;
+}
+
+.disclaimer p{
+  font-family: Armata;
+  font-size: clamp(6px, 9px, 12px);
+  font-weight: 400;
+  line-height: 12.5px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+#hidden {
+  display: none;
+}
+
+
+
+@media (max-width: 895px) {
+  .textbox1 , .textbox2{
+    margin: 0px 24px
+  }
+
+  .login-form, .welcome-text, .signup-form{
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 840px) {
+  .welcome-text {
+    display: none;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  #register{
+    display: none;
+  }
+
+  #hidden{
+    display: inline;
+  }
+
+  .signup-form {
+    display: none;
+  }
+}

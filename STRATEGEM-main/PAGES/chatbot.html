@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="icon" href="../IMAGES/logo.png">
+    <link rel="stylesheet" href="../STYLES/chatbot.css">
+    <link rel="stylesheet" href="../STYLES/header.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="../SCRIPTS/chatbot.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class = "navbar-content-container"> 
+                <div class="navbar-brand">
+                    <span class="site-title">STRATEGEM</span>
+                </div>
+            </div>
+                <div class="hamburger" id = "menuButton">☰</div>
+                <ul class="nav-links">
+                    <li><a href="../PAGES/home.html">Home</a></li>
+                    <li><a href="../PAGES/chatbot.html">Chatbot</a></li>
+                    <li><a href="../PAGES/champions.html">Champions</a></li>
+                    <li><a href="../PAGES/tierlist.html">Tier List</a></li>
+                    <li><a href="../PAGES/playerpicks.html">Player Picks</a></li>
+
+                    <li class="profile-dropdown">
+                        <a href="#" id="profileButton">
+                            <img src="../IMAGES/header-images/User.png" alt="profile">
+                        </a>
+                        <!-- Dropdown Menu -->
+                        <div class="dropdown-menu">
+                            <a href="../PAGES/profile.html">Profile</a>
+                            <a href="../PAGES/faq.html">FAQs</a>
+                            <a href="../PAGES/login.html" style="color: red; font-weight: 700" >Log out</a>
+                        </div>
+                    </li>
+                </ul>
+        </nav>
+
+    <div id="sidebar">
+  
+        <div class="menu-bar">
+            <div class="sidebar-title"> <span> STRATEGEM </span> </div>
+          <button class="close-btn" id="closeButton">&times;</button>
+        </div>
+        <a href="../PAGES/profile.html">
+        <div class = "user-profile"> 
+            <img src="../IMAGES/header-images/profile.png" alt="profile picture"> 
+        </a>
+            <h2> Ken Takakura </h2> 
+
+        </div>
+        <div class="sidebar-content">
+          <a href="../PAGES/home.html">Home</a>
+          <a href="../PAGES/chatbot.html">Talk with Ahri</a>
+          <a href="../PAGES/champions.html">Champions</a>
+          <a href="../PAGES/tierlist.html">Tier List</a>
+          <a href="../PAGES/playerpicks.html">Player Picks</a>
+          <a href="../PAGES/faq.html">FAQs</a>
+          <a href="../PAGES/login.html" style="color: red;">Log Out</a>
+            
+        </div>
+      </div>
+
+    </header>
+
+    <main>
+        <section class="initial-container">
+            <div> 
+            <img class = "ahri-icon" src="../images/ahribot.png" alt="ahri">
+            <p class="ahri-initial-greeting">I'm Ahri, your Nine-Tailed Fox <span class="break-line"><br></span> Assistant</p>
+            <a target="_blank" href="https://ahribot.streamlit.app"> 
+                <button class="button-chatbot"> 
+                    <span> Summoner, what's your next move? ⚔️ </span>
+                </button> 
+            </a>
+        </div>
+        <div>
+            <img class = "ahri-sprite" src="../IMAGES/ahrisprite.png" alt="ahri-sprite">
+        </div>
+        </section>
+        
+    </main>
+    <footer>
+        <div class="footer-parent">
+            <div class="footer-container">
+                <p> 
+                    Strategem may commit mistakes. Please verify its response.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../SCRIPTS/header.js"></script>
+</body>
+</html>

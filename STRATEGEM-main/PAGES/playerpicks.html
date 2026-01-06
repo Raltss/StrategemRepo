@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Player Picks</title>
+  <link rel="stylesheet" href="../STYLES/playerpicks.css">
+  <link rel="stylesheet" href="../STYLES/header.css">
+  <link rel="stylesheet" href="../STYLES/footer.css">
+  <link rel="stylesheet" href="../STYLES/filtertwo.css">
+  <link rel="icon" href="../IMAGES/logo.png"> 
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+        <div class = "navbar-content-container"> 
+            <div class="navbar-brand">
+                <span class="site-title">STRATEGEM</span>
+            </div>
+        </div>
+            <div class="hamburger" id = "menuButton">☰</div>
+            <ul class="nav-links">
+                <li><a href="../PAGES/home.html">Home</a></li>
+                <li><a href="../PAGES/chatbot.html">Chatbot</a></li>
+                <li><a href="../PAGES/champions.html">Champions</a></li>
+                <li><a href="../PAGES/tierlist.html">Tier List</a></li>
+                <li><a href="../PAGES/playerpicks.html">Player Picks</a></li>
+
+                <li class="profile-dropdown">
+                    <a href="#" id="profileButton">
+                        <img src="../IMAGES/header-images/User.png" alt="profile">
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <div class="dropdown-menu">
+                        <a href="../PAGES/profile.html">Profile</a>
+                        <a href="../PAGES/faq.html">FAQs</a>
+                        <a href="../PAGES/login.html" style="color: red; font-weight: 700" >Log out</a>
+                    </div>
+                </li>
+            </ul>
+    </nav>
+
+<div id="sidebar">
+
+    <div class="menu-bar">
+        <div class="sidebar-title"> <span> STRATEGEM </span> </div>
+      <button class="close-btn" id="closeButton">&times;</button>
+    </div>
+    <a href="../PAGES/profile.html">
+    <div class = "user-profile"> 
+        <img src="../IMAGES/header-images/profile.png" alt="profile picture"> 
+    </a>
+        <h2> Ken Takakura </h2> 
+
+    </div>
+    <div class="sidebar-content">
+      <a href="../PAGES/home.html">Home</a>
+      <a href="../PAGES/chatbot.html">Talk with Ahri</a>
+      <a href="../PAGES/champions.html">Champions</a>
+      <a href="../PAGES/tierlist.html">Tier List</a>
+      <a href="../PAGES/playerpicks.html">Player Picks</a>
+      <a href="../PAGES/faq.html">FAQs</a>
+      <a href="../PAGES/login.html" style="color: red;">Log Out</a>
+        
+    </div>
+  </div>
+
+</header>
+
+    <section class = "filters">
+      <nav class="filter-container">
+          <button class="filter-button" data-role="Top Lane">Top Lane</button>
+          <button class="filter-button" data-role="Jungle">Jungle</button>
+          <button class="filter-button" data-role="Mid Lane">Middle Lane</button>
+          <button class="filter-button" data-role="Support">Support</button>
+          <button class="filter-button" data-role="Bottom Lane">Bot Lane</button>
+
+          <select id="role-filter" class="filter-dropdown" onchange="filterChampions(this.value)">
+              <option value="Mid Lane">Mid Lane</option>
+              <option value="Top Lane">Top Lane</option>
+              <option value="Bottom Lane">Bottom Lane</option>
+              <option value="Support">Support</option>
+              <option value="Jungle">Jungle</option>
+          </select>
+      </nav>
+   </section>       
+
+  <div class="container" id="cont-one">
+    <h2 class="section-title">Most Picked Champions</h2>
+    <table class="champion-table">
+      <thead>
+        <tr class="first">
+        <th ></th>
+        <th ></th>
+          <th class="Champion">Champion</th>
+          <th class="Matches">Matches</th>
+          <th class="Pick-Rate">Pick Rate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="empty1">
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="rank">1</td>
+          <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+          <td class="champ_name">Fizz</td>
+          <td class="matches">100,000</td>
+          <td class="high-pick-rate">30.05%</td>
+        </tr>
+        <tr class="empty">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+          <td class="champ_name">Fizz</td>
+          <td class="matches">100,000</td>
+          <td class="high-pick-rate">25.32%</td>
+        </tr>
+        <tr class="empty">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+          <td class="champ_name">Fizz</td>
+          <td class="matches">100,000</td>
+          <td class="high-pick-rate">18.91%</td>
+        </tr>
+        <tr class="empty">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+          <td class="champ_name">Fizz</td>
+          <td class="matches">100,000</td>
+          <td class="high-pick-rate">18.91%</td>
+        </tr>
+        <tr class="empty">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+          <td class="champ_name">Fizz</td>
+          <td class="matches">100,000</td>
+          <td class="high-pick-rate">18.91%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="container" id="cont-two">
+    <h2 class="section-title">Least Picked Champions</h2>
+    <table class="champion-table">
+      <thead>
+        <tr class="first">
+            <th ></th>
+            <th ></th>
+              <th class="Champion">Champion</th>
+              <th class="Matches">Matches</th>
+              <th class="Pick-Rate">Pick Rate</th>
+            </tr>
+      </thead>
+      <tbody>
+        <tr class="empty1">
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+            <td class="rank">1</td>
+            <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+            <td class="champ_name">Fizz</td>
+            <td class="matches" id="Red">100,000</td>
+            <td class="low-pick-rate" id="Red">30.05%</td>
+          </tr>
+          <tr class="empty">
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+          </tr>
+          <tr>
+            <td class="rank">2</td>
+            <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+            <td class="champ_name">Fizz</td>
+            <td class="matches" id="Red">100,000</td>
+            <td class="low-pick-rate" id="Red">25.32%</td>
+          </tr>
+          <tr class="empty">
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+          </tr>
+          <tr>
+            <td class="rank">3</td>
+            <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+            <td class="champ_name">Fizz</td>
+            <td class="matches" id="Red">100,000</td>
+            <td class="low-pick-rate" id="Red">18.91%</td>
+          </tr>
+          <tr class="empty">
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+          </tr>
+          <tr>
+            <td class="rank">4</td>
+            <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+            <td class="champ_name">Fizz</td>
+            <td class="matches"id="Red">100,000</td>
+            <td class="low-pick-rate" id="Red">18.91%</td>
+          </tr>
+          <tr class="empty">
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+          </tr>
+          <tr>
+            <td class="rank">5</td>
+            <td class="champ_icon"><img src="../IMAGES/Mask group.png"></td>
+            <td class="champ_name">Fizz</td>
+            <td class="matches"id="Red">100,000</td>
+            <td class="low-pick-rate"id="Red">18.91%</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+  <footer>
+    <div class="footer-parent">
+        <div class="footer-container">
+            <p> 
+                ©2024 Copyright: Strategem.com. Strategem isn't endorsed by Riot Games and doesn't reflect the views or opinions 
+                of Riot Games or anyone officially involved in producing or managing League of Legends. League of Legends™ and Riot
+                Games are trademarks or registered trademarks of Riot Games, Inc.
+            </p>
+        </div>
+    </div>
+</footer>
+  <script src = "../SCRIPTS/header.js"></script>
+  <script src= "../SCRIPTS/picks.js"></script>
+</body>
+</html>

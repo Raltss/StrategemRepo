@@ -1,0 +1,265 @@
+body {
+  height: 100vh;
+  background-image: url('../IMAGES/bg2.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 700px;
+  max-height: 490px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#cont-one {
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 45px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  font-family: 'SK Concretica', sans-serif;
+  letter-spacing: 1px;
+  font-weight: lighter;
+  margin-top: 1px;
+}
+
+.champion-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.champion-table img {
+  margin: 0;
+  width: 55px;
+  height: 55px;
+  margin-left: 25px;
+  border-radius: 15px;
+}
+
+.champion-table img::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.4) 100%);
+  background-image: inherit;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: scaleY(-1);
+  transform-origin: top;
+}
+
+.champion-table td {
+  padding: 5px;
+  text-align: left;
+  background-color: black;
+}
+
+@keyframes shuffle {
+  0% {
+    transform: translateY(50px) translateX(-30px);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(-10px) translateX(20px);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(0) translateX(0);
+    opacity: 1;
+  }
+}
+
+.champion-table .rank,
+.champion-table .champ_icon,
+.champion-table .champ_name,
+.champion-table .matches,
+.champion-table .high-pick-rate,
+.champion-table .low-pick-rate {
+  animation: shuffle 1s ease-out forwards;
+}
+
+.champion-table .rank {
+  border-bottom-left-radius: 15px;
+  border-top-left-radius: 15px;
+  width: 5px;
+}
+
+.champion-table .high-pick-rate,
+.champion-table .low-pick-rate {
+  border-bottom-right-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.rank {
+  color: #FFFFFF;
+  text-indent: 28px;
+  width: 0px;
+  font-family: 'SK Concretica', sans-serif;
+  font-size: 22px;
+}
+
+.high-pick-rate {
+  color: #6DCB68; /* Green for high pick rate and high matches */
+  font-family: 'Neue Montreal', sans-serif;
+  width: 120px;
+  text-indent: 8px;
+}
+
+.matches {
+  color: white;
+  width: 180px;
+  font-family: 'Neue Montreal', sans-serif;
+  text-indent: 7px;
+}
+
+.champ_name {
+  color: #D8D8D8;
+  width: 230px;
+  text-indent: 50px;
+  font-family: 'Neue Montreal', sans-serif;
+}
+
+.Champion,
+.Matches,
+.Pick-Rate {
+  font-size: 13px;
+  color: #737272;
+  text-align: left;
+  font-family: 'SK Concretica', sans-serif;
+  letter-spacing: 0.5px;
+  font-weight: lighter;
+}
+
+.Champion {
+  text-indent: 55px;
+}
+
+.Matches {
+  text-indent: 13px;
+}
+
+.Pick-Rate {
+  text-indent: 3px;
+}
+
+.low-pick-rate {
+  color: #CB6868; /* RED FOR LOW PICK RATE AND LOW MATCHES */
+  font-family: 'Neue Montreal', sans-serif;
+  width: 120px;
+  text-indent: 8px;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+    max-width: 90%;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+
+  .champion-table {
+    font-size: 12px;
+  }
+
+  .champion-table img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .champion-table td {
+    padding: 8px;
+  }
+
+  .rank {
+    text-indent: 18px;
+    font-size: 18px;
+  }
+
+  .champ_name {
+    width: 180px;
+    text-indent: 50px;
+  }
+
+  .matches {
+    width: 120px;
+    text-indent: 5px;
+  }
+
+  .high-pick-rate,
+  .low-pick-rate {
+    width: 100px;
+  }
+
+  .Champion, .Matches, .Pick-Rate {
+    font-size: 11px;
+  }
+
+  #cont-one {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 8px;
+    max-width: 100%;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .champion-table {
+    font-size: 10px;
+  }
+
+  .champion-table img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .champion-table td {
+    padding: 6px;
+  }
+
+  .rank {
+    text-indent: 10px;
+    font-size: 16px;
+  }
+
+  .champ_name {
+    width: 150px;
+    text-indent: 50px;
+  }
+
+  .matches {
+    width: 100px;
+    text-indent: 3px;
+  }
+
+  .high-pick-rate,
+  .low-pick-rate {
+    width: 80px;
+  }
+
+  .Champion, .Matches, .Pick-Rate {
+    font-size: 9px;
+  }
+  #cont-one {
+    margin-bottom: 40px;
+  }
+}

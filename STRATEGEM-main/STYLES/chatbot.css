@@ -1,0 +1,240 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: url("../images/backg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+  main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+
+  footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: .3rem; 
+    text-align: center; 
+  }
+  .initial-container {
+    width: 70vw;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;  /* added grid */
+
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between; 
+    flex: 1;
+    line-height: 3.2rem;
+    animation: fadeIN 4s ease-out forwards;
+    opacity: 0;
+    margin-top: 12rem;
+}
+
+.initial-container .ahri-icon {
+    height: clamp(30px, 80px, 150px);
+    width: clamp(30px, 80px, 150px);
+    display: none;
+}
+
+/* Added ahri sprite image */
+.initial-container .ahri-sprite {
+    margin-bottom: 2rem;
+    margin-left: auto; 
+    width: auto; 
+    max-height: 50vh;
+    max-width: 100%; 
+    
+    filter: grayscale(80%);
+    animation: fadeInColorAndBack 8s ease-in-out infinite;
+}
+
+
+@keyframes fadeInColorAndBack {
+    0% {
+        filter: grayscale(80%);
+    }
+    50% {
+        filter: grayscale(0%);
+    }
+    100% {
+        filter: grayscale(80%);
+    }
+}
+
+.ahri-initial-greeting {
+    font-family: 'SK Concretica', sans-serif;
+    font-size: clamp(2rem, 3.5vw, 4rem);
+    font-weight: bolder;
+    color: white;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+
+.ahri-initial-greeting:hover {
+    text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.4); 
+}
+
+.button-chatbot {
+    font-family: 'SK Concretica', sans-serif;
+    background-color: rgb(23, 22, 22);
+    color: transparent;
+    cursor: pointer;
+    padding: 1rem;
+    border-radius: 10px;
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    width: auto;
+    border: 1px solid rgb(73, 72, 72);
+}
+
+.button-chatbot::before {
+    content: '';
+    background: linear-gradient(45deg, rgb(234, 255, 43), rgb(7, 165, 204), rgb(48, 189, 255));
+    background-size: 300%;
+    animation: gradientAnimation 4s ease infinite;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; 
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.button-chatbot span {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(45deg, rgb(234, 255, 43), rgb(7, 165, 204), rgb(48, 189, 255));
+    animation: gradientAnimation 4s ease infinite;
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 500;
+    font-size: clamp(.7rem, 1.2rem, 1.7rem);
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes fadeIN {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+
+/* Warning text */
+.warning-text {
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: clamp(0.5rem, 0.6vw, 1rem);
+    font-weight: 300;
+    text-align: center;
+}
+footer p {
+     font-family: 'Poppins', sans-serif;
+     font-weight:lighter;
+     color: white;
+     letter-spacing: 0.5px;
+     z-index: 100;
+     font-size: clamp(0.5rem, .8vw, 1vw);
+     line-height: 1.5;
+     /* max-width: 800px;  */
+     margin-bottom: .5rem; 
+     /* padding-top: 1rem;  */
+     width: 100%;  /* !ADDED  */
+     letter-spacing: 1px; /* !ADDED  */
+}
+
+
+.break-line {
+        display: inline; 
+ }
+
+ @media (max-height: 1280px) {
+    .initial-container .ahri-sprite {
+        max-height: 350px;
+    }
+}
+
+@media (min-height: 1281px) {
+    .initial-container .ahri-sprite {
+        max-height: 50vh;
+    }
+}
+
+ @media (max-width: 1240px){
+    .break-line{
+        display : none;
+    }
+ }
+ @media (max-width: 768px){
+    .initial-container .ahri-sprite {
+        display: none;
+    }
+
+    .initial-container .ahri-icon {
+        display: inline !important;
+    }
+
+    .initial-container{
+        align-items: center;
+        text-align: center;
+    }
+ }
+@media (max-width: 570px) {
+    .warning-text {
+        font-size: 0.3rem !important;
+    }
+}

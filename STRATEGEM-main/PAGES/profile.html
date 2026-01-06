@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="../STYLES/profile.css" />
+    <link rel="stylesheet" href="../STYLES/footer.css" />
+    <link rel="stylesheet" href="../STYLES/header.css" />
+    <script
+      src="https://kit.fontawesome.com/1e4f3edaaa.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+          <div class = "navbar-content-container"> 
+              <div class="navbar-brand">
+                  <span class="site-title">STRATEGEM</span>
+              </div>
+          </div>
+              <div class="hamburger" id = "menuButton">☰</div>
+              <ul class="nav-links">
+                  <li><a href="../PAGES/home.html">Home</a></li>
+                  <li><a href="../PAGES/chatbot.html">Chatbot</a></li>
+                  <li><a href="../PAGES/champions.html">Champions</a></li>
+                  <li><a href="../PAGES/tierlist.html">Tier List</a></li>
+                  <li><a href="../PAGES/playerpicks.html">Player Picks</a></li>
+
+                  <li class="profile-dropdown">
+                      <a href="#" id="profileButton">
+                          <img src="../IMAGES/header-images/User.png" alt="profile">
+                      </a>
+                      <!-- Dropdown Menu -->
+                      <div class="dropdown-menu">
+                          <a href="../PAGES/profile.html">Profile</a>
+                          <a href="../PAGES/faq.html">FAQs</a>
+                          <a href="../PAGES/login.html" style="color: red; font-weight: 700" >Log out</a>
+                      </div>
+                  </li>
+              </ul>
+      </nav>
+
+  <div id="sidebar">
+
+      <div class="menu-bar">
+          <div class="sidebar-title"> <span> STRATEGEM </span> </div>
+        <button class="close-btn" id="closeButton">&times;</button>
+      </div>
+      <a href="../PAGES/profile.html">
+      <div class = "user-profile"> 
+          <img src="../IMAGES/header-images/profile.png" alt="profile picture"> 
+      </a>
+          <h2> Ken Takakura </h2> 
+
+      </div>
+      <div class="sidebar-content">
+        <a href="../PAGES/home.html">Home</a>
+        <a href="../PAGES/chatbot.html">Talk with Ahri</a>
+        <a href="../PAGES/champions.html">Champions</a>
+        <a href="../PAGES/tierlist.html">Tier List</a>
+        <a href="../PAGES/playerpicks.html">Player Picks</a>
+        <a href="../PAGES/faq.html">FAQs</a>
+        <a href="../PAGES/login.html" style="color: red;">Log Out</a>
+          
+      </div>
+    </div>
+
+  </header>
+
+    <script src="../SCRIPTS/profile.js"></script>
+    <form>
+      <div class="flex-center">
+        <div class="grid-container">
+          <div class="photo_box">
+            <div class="photo_container">
+              <div class="camera_container" onclick="openModal()">
+                <img src="../IMAGES/profile/camera.png" />
+              </div>
+              <img src="../IMAGES/profile/profile.png" id="profile_picture" />
+            </div>
+          </div>
+          <div class="info_box">
+            <div class="form-group">
+              <label for="username">Username</label> <br />
+              <input
+                type="text"
+                id="username"
+                placeholder="Ken Takakura"
+                disabled
+              />
+            </div>
+          </div>
+          <div class="info_box">
+            <div class="form-group">
+              <label for="email">Email</label> <br />
+              <input
+                type="text"
+                id="email"
+                placeholder="Okarun@gmail.com"
+                disabled
+              />
+            </div>
+          </div>
+          <div class="info_box">
+            <div class="form-group">
+              <label for="password">Password</label> <br />
+              <input
+                type="password"
+                id="password"
+                placeholder="**********"
+                disabled
+              />
+              <i
+                class="fa-solid fa-eye"
+                style="color: #9e9c9c"
+                onclick="toggleOpacity()"
+              ></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+    <div class="modal" id="modal" onclick="openModal()">
+      <div class="modal-inner">
+        <img src="../IMAGES/profile/add_image.png" />
+        <div>
+          <form>
+            <input type="file" id="file-upload" hidden />
+            <label for="file-upload">Upload Photo</label>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
